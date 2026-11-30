@@ -739,10 +739,14 @@ www.youtube.com##.ytContentMetadataViewModelMetadataRowWrap:has([d^="M10.373 1.5
 ! Comment by specific user (Base level) 
 www.youtube.com##ytd-comment-thread-renderer:has(> #comment-container > ytd-comment-view-model > #body > #author-thumbnail > #author-thumbnail-button[aria-label="@ShayyTV"])
 m.youtube.com##.ytwPlayerTimeDisplayPlayerBarActionContainer:has(> [aria-label="In this video"])
-! Comment with gif
-www.youtube.com##ytd-comment-thread-renderer:has(ytw-comment-image-attachment-view-model)
 ! "Experiencing interruptions?" notice during initial video buffer
 www.youtube.com##snackbar-container:has-text(Experiencing interruptions?)
+
+! -- https://m.youtube.com/post/UgkxhSvcu_YwTiDqZTAsfpnBEohb9p9R7Por?ra=m
+! Comment with gif
+www.youtube.com##ytd-comment-thread-renderer:has(ytw-comment-image-attachment-view-model)
+! * mobile
+m.youtube.com##ytm-comment-thread-renderer:has(> ytm-comment-renderer .YtmCommentRendererUnsupportedText)
 
 ! -- https://www.youtube.com/watch?v=0t_KZ4JZ1_U
 ! Join button
