@@ -566,14 +566,18 @@ www.reddit.com##[aria-label="Profile information"] [role="listitem"]:has([href="
 reuters.com##[data-testid="ContextWidget"]:has([role="tablist"] > [data-testid="companies-tab"]:only-child)
 
 ! == Rule 34 ==
+! -- https://rule34.xxx/index.php?page=post&s=list&tags=all
 ! Header button
 rule34.xxx##li:has(> [href="https://rule34.xxx/index.php?page=icame"])
 ! Shirt promo banner
 rule34.xxx##.horizontalFlexWithMargins:has(img[src="https://rule34.xxx/images/rule34_merch.jpg"])
+! Sidebar ad
+rule34.xxx##.postListSidebarRight
 ! "Filter AI posts" option
 ! * Only hide if option has already been enabled
 rule34.xxx###displayOptions:has(#chkFilterAI[checked])
 
+! -- Image page
 ! Author promo on image page
 rule34.xxx###pv_leaderboard
 
