@@ -825,6 +825,10 @@ studio.youtube.com##yt-third-party-share-target-section-renderer
 ! Quizzes
 studio.youtube.com###entrypoint-posts-row
 
+! -- https://www.youtube.com/feed/library
+! Get Premium button
+m.youtube.com,www.youtube.com##.ytFlexibleActionsViewModelAction:has([href="/premium"])
+
 ! == Zero To Mastery ==
 ! -- https://zerotomastery.io/blog/bash-if-file-exists/
 ! Quiz
