@@ -826,6 +826,9 @@ studio.youtube.com##ytshopping-uploads-video-elements-entry-point
 studio.youtube.com##.promote-after-upload
 ! Popup survey dialog
 studio.youtube.com###google-hats-survey
+! Visibility - Members only
+studio.youtube.com##tp-yt-paper-radio-button[name="SPONSORS_ONLY"][aria-checked="false"]
+studio.youtube.com##tp-yt-paper-radio-button[name="SPONSORS_ONLY"][aria-checked="false"] + .visibility-description
 ! Share links on third party sites
 studio.youtube.com##yt-third-party-share-target-section-renderer
 
