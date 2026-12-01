@@ -336,6 +336,8 @@ github.com##.logged-in:not(:has(.GlobalNav [title^=" Users managed by "])) [data
 ! --  https://github.com/Stevoisiak/Stevos-AI-Blocklist/pull/13
 ! Promo for new PR overview beta
 github.com##button[aria-label="Try the Overview page"]
+github.com##[data-component="Popover"]:has-text(Try the new pull requests Overview page!)
+! class = lh-default Heading__C1ADSH, check if this uniquely identifies this specific popup to avoid using has-text()
 
 ! -- https://github.com/dashboard
 ! Trending Repositories
