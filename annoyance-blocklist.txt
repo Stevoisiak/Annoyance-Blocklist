@@ -525,8 +525,8 @@ www.reddit.com##.py-xs.mt-2xs
 www.reddit.com##[pagetype="home"] article:has(> shreddit-post[post-title*="Trump"])
 www.reddit.com##[pagetype="home"] article:has(> shreddit-post[post-title*="Trump"]) + hr
 ! App post
-www.reddit.com##[pagetype="home"] article:has(> shreddit-post[recommendation-source="dev_platform"])
-www.reddit.com##[pagetype="home"] article:has(> shreddit-post[recommendation-source="dev_platform"]) + hr
+www.reddit.com##shreddit-feed article:has(devvit2-custom-post)
+www.reddit.com##shreddit-feed article:has(devvit2-custom-post) + hr
 
 
 ! -- https://www.reddit.com/r/uBlockOrigin/
