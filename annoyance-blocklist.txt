@@ -1,7 +1,7 @@
 [Adblock]
-! Title: Stevo's Annoyance Blocklist
+! Title: Stevo's Annoyance Blocklist (Migrated to codeberg)
 ! Expires: 1 day (update frequency)
-! Homepage: https://github.com/Stevoisiak/Annoyance-Blocklist
+! Homepage: https://codeberg.org/Stevoisiak/Annoyance-Blocklist
 
 ! == Adblock Warning ==
 freefrontend.com##.adblock-notice
